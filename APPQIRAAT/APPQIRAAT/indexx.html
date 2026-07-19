@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Interactive Learning of Imam Hamzah's Qiraat</title>
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+    background:#d9d9d9;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    height:100vh;
+}
+
+/* Phone Frame */
+.phone{
+    width:360px;
+    height:740px;
+    background:#ffffff;
+    border:12px solid #222;
+    border-radius:35px;
+    overflow:hidden;
+    position:relative;
+    box-shadow:0 10px 30px rgba(0,0,0,0.3);
+}
+
+/* Status Bar */
+.statusbar{
+    height:30px;
+    background:#ffffff;
+}
+
+/* Splash Screen */
+.splash{
+    height:calc(100% - 30px);
+    background:linear-gradient(to bottom,#0F766E,#115E59);
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    color:white;
+    text-align:center;
+    padding:20px;
+}
+
+/* Logo */
+.logo{
+    width:120px;
+    height:120px;
+    border-radius:50%;
+    background:white;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    font-size:60px;
+    margin-bottom:30px;
+    color:#0F766E;
+}
+
+/* Title */
+h1{
+    font-size:22px;
+    line-height:1.5;
+    margin-bottom:15px;
+}
+
+p{
+    font-size:15px;
+    opacity:0.9;
+}
+
+/* Loading */
+.loader{
+    margin-top:40px;
+    width:180px;
+    height:8px;
+    background:#ffffff55;
+    border-radius:20px;
+    overflow:hidden;
+}
+
+.bar{
+    width:0%;
+    height:100%;
+    background:#FFD54F;
+    animation:loading 3s linear forwards;
+}
+
+@keyframes loading{
+
+0%{
+width:0%;
+}
+
+100%{
+width:100%;
+}
+
+}
+
+</style>
+
+<script>
+
+setTimeout(function(){
+
+window.location.href="home.html";
+
+},3000);
+
+</script>
+
+</head>
+
+<body>
+
+<div class="phone">
+
+<div class="statusbar"></div>
+
+<div class="splash">
+
+<div class="logo">
+🕌
+</div>
+
+<h1>
+Interactive Learning<br>
+of Imam Hamzah's Qiraat
+</h1>
+
+<p>
+Welcome to the Interactive Learning Application
+</p>
+
+<div class="loader">
+<div class="bar"></div>
+</div>
+
+</div>
+
+</div>
+
+</body>
+</html>

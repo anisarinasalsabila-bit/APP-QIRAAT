@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>سلسلة الإسناد (السند)</title>
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+    background:#d9d9d9;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    height:100vh;
+}
+
+/* Smartphone Frame */
+.phone{
+    width:360px;
+    height:740px;
+    background:#ffffff;
+    border:12px solid #222;
+    border-radius:35px;
+    overflow:hidden;
+    box-shadow:0 10px 30px rgba(0,0,0,0.3);
+}
+
+/* Header */
+.header{
+    background:#0F766E;
+    color:white;
+    text-align:center;
+    padding:20px;
+}
+
+.header h2{
+    font-size:22px;
+}
+
+/* Content */
+.content{
+    padding:20px;
+    height:560px;
+    overflow-y:auto;
+}
+
+/* Sanad Tree */
+.tree{
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+}
+
+.node{
+    width:230px;
+    background:#0F766E;
+    color:white;
+    padding:12px;
+    border-radius:12px;
+    text-align:center;
+    font-size:16px;
+    font-weight:bold;
+}
+
+.line{
+    font-size:28px;
+    color:#0F766E;
+    margin:6px 0;
+}
+
+/* Information Card */
+.info{
+    margin-top:30px;
+    background:#F5F5F5;
+    border-right:5px solid #0F766E; /* Ditukar ke border-right untuk kesesuaian tulisan Arab (RTL) */
+    border-radius:12px;
+    padding:15px;
+}
+
+.info h3{
+    color:#0F766E;
+    margin-bottom:10px;
+}
+
+.info p{
+    color:#555;
+    font-size:14px;
+    line-height:1.6;
+    text-align:justify;
+}
+
+/* Footer */
+.footer{
+    display:flex;
+    justify-content:space-around;
+    align-items:center;
+    padding:15px;
+}
+
+/* Buttons */
+.btn{
+    background:#0F766E;
+    color:white;
+    text-decoration:none;
+    padding:10px 18px;
+    border-radius:10px;
+    font-weight:bold;
+    transition:0.3s;
+}
+
+.btn:hover{
+    background:#115E59;
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="phone">
+
+    <!-- Header -->
+    <div class="header">
+        <h2>سلسلة الإسناد (السند)</h2>
+    </div>
+
+    <!-- Content -->
+    <div class="content">
+
+        <div class="tree">
+
+            <div class="node">
+                النبي محمد ﷺ
+            </div>
+
+            <div class="line">│</div>
+
+            <div class="node">
+                الصحابة رضي الله عنهم
+            </div>
+
+            <div class="line">│</div>
+
+            <div class="node">
+                التابعين رحمهم الله
+            </div>
+
+            <div class="line">│</div>
+
+            <div class="node">
+                حمزة بن حبيب الزيات
+            </div>
+
+        </div>
+
+        <div class="info">
+
+            <h3>شجرة السند</h3>
+
+            <p>
+                توضح شجرة السند المبسطة هذه سلاسل انتقال قراءة الإمام حمزة. وتبدأ السلسلة بالنبي محمد ﷺ، تليها طبقة الصحابة، ثم التابعين، وصولاً إلى الإمام حمزة بن حبيب الزيات، أحد القراء السبعة المعتمدين.
+            </p>
+
+        </div>
+
+    </div>
+
+    <!-- Footer -->
+    <div class="footer">
+
+        <!-- Anak panah disesuaikan arahnya untuk pembacaan teks Arab -->
+        <a href="biography.html" class="btn">الرجوع ➔</a>
+
+        <a href="home.html" class="btn">🏠 الرئيسية</a>
+
+        <a href="narrators.html" class="btn">⬅ التالي</a>
+
+    </div>
+
+</div>
+
+</body>
+</html>
